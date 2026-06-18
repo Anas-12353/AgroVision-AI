@@ -1,0 +1,722 @@
+{
+  "trained": true,
+  "trainedAt": "2026-06-14T16:00:51.363Z",
+  "modelType": "CNN-LSTM",
+  "framework": "TensorFlow.js",
+  "trainRows": 93,
+  "testRows": 24,
+  "epochs": 100,
+  "metrics": {
+    "rmse": 1.030562,
+    "mae": 0.736162,
+    "r2": 0.9579,
+    "mape": 37.05,
+    "accuracy": 82.5
+  },
+  "perCrop": {
+    "Cotton": {
+      "rmse": 0.779332,
+      "mae": 0.663489,
+      "r2": 0,
+      "mape": 33.5,
+      "accuracy": 68.1,
+      "testSamples": 5,
+      "latestPredicted": 2.780897
+    },
+    "Maize": {
+      "rmse": 0.287668,
+      "mae": 0.287668,
+      "r2": 0,
+      "mape": 8.25,
+      "accuracy": 91.8,
+      "testSamples": 1,
+      "latestPredicted": 3.200232
+    },
+    "Potatoes": {
+      "rmse": 2.733436,
+      "mae": 2.491037,
+      "r2": 0,
+      "mape": 14,
+      "accuracy": 86.1,
+      "testSamples": 2,
+      "latestPredicted": 14.050915
+    },
+    "Pulses": {
+      "rmse": 0.415375,
+      "mae": 0.379506,
+      "r2": 0,
+      "mape": 54.26,
+      "accuracy": 46.1,
+      "testSamples": 3,
+      "latestPredicted": 0.945425
+    },
+    "Rice": {
+      "rmse": 0.395971,
+      "mae": 0.395899,
+      "r2": 0,
+      "mape": 11.7,
+      "accuracy": 88.4,
+      "testSamples": 2,
+      "latestPredicted": 3.245566
+    },
+    "Sorghum": {
+      "rmse": 0.822094,
+      "mae": 0.803543,
+      "r2": 0,
+      "mape": 131.86,
+      "accuracy": 0,
+      "testSamples": 3,
+      "latestPredicted": 1.653403
+    },
+    "Sunflower": {
+      "rmse": 0.031641,
+      "mae": 0.027961,
+      "r2": 0.8253,
+      "mape": 2.14,
+      "accuracy": 97.8,
+      "testSamples": 2,
+      "latestPredicted": 1.206952
+    },
+    "Tomatoes": {
+      "rmse": 0.992486,
+      "mae": 0.985794,
+      "r2": 0,
+      "mape": 9.81,
+      "accuracy": 90.2,
+      "testSamples": 3,
+      "latestPredicted": 8.397792
+    },
+    "Wheat": {
+      "rmse": 0.732735,
+      "mae": 0.575483,
+      "r2": 0,
+      "mape": 23.33,
+      "accuracy": 77.9,
+      "testSamples": 3,
+      "latestPredicted": 2.55995
+    }
+  },
+  "cropPredictions": {
+    "Cotton": {
+      "yield": 2.7809,
+      "rmse": 0.779332,
+      "mae": 0.663489,
+      "r2": 0,
+      "conf": 68.1,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 2.211,
+          "predicted": 2.2428
+        },
+        {
+          "year": 2013,
+          "actual": 2.272,
+          "predicted": 2.2428
+        },
+        {
+          "year": 2014,
+          "actual": 2.302,
+          "predicted": 2.2428
+        },
+        {
+          "year": 2015,
+          "actual": 1.679,
+          "predicted": 2.2428
+        },
+        {
+          "year": 2016,
+          "actual": 2.104,
+          "predicted": 2.2428
+        },
+        {
+          "year": 2017,
+          "actual": 2.168,
+          "predicted": 2.2428
+        },
+        {
+          "year": 2018,
+          "actual": 2.035,
+          "predicted": 2.8037
+        },
+        {
+          "year": 2019,
+          "actual": 1.78,
+          "predicted": 2.8037
+        },
+        {
+          "year": 2020,
+          "actual": 1.662,
+          "predicted": 2.8037
+        },
+        {
+          "year": 2021,
+          "actual": 2.115,
+          "predicted": 2.8037
+        },
+        {
+          "year": 2022,
+          "actual": 1.124,
+          "predicted": 2.8037
+        },
+        {
+          "year": 2023,
+          "actual": 2.027,
+          "predicted": 2.7809
+        }
+      ]
+    },
+    "Maize": {
+      "yield": 3.2002,
+      "rmse": 0.287668,
+      "mae": 0.287668,
+      "r2": 0,
+      "conf": 91.8,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 3.983,
+          "predicted": 3.983
+        },
+        {
+          "year": 2013,
+          "actual": 4.231,
+          "predicted": 4.231
+        },
+        {
+          "year": 2014,
+          "actual": 4.321,
+          "predicted": 4.321
+        },
+        {
+          "year": 2015,
+          "actual": 4.425,
+          "predicted": 4.425
+        },
+        {
+          "year": 2016,
+          "actual": 4.549,
+          "predicted": 4.549
+        },
+        {
+          "year": 2017,
+          "actual": 4.718,
+          "predicted": 4.718
+        },
+        {
+          "year": 2018,
+          "actual": 4.968,
+          "predicted": 4.968
+        },
+        {
+          "year": 2019,
+          "actual": 5.614,
+          "predicted": 5.614
+        },
+        {
+          "year": 2020,
+          "actual": 6.305,
+          "predicted": 6.305
+        },
+        {
+          "year": 2021,
+          "actual": 5.764,
+          "predicted": 5.764
+        },
+        {
+          "year": 2022,
+          "actual": 6.337,
+          "predicted": 6.337
+        },
+        {
+          "year": 2023,
+          "actual": 5.999,
+          "predicted": 5.999
+        }
+      ]
+    },
+    "Potatoes": {
+      "yield": 14.0509,
+      "rmse": 2.733436,
+      "mae": 2.491037,
+      "r2": 0,
+      "conf": 86.1,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 18.34,
+          "predicted": 16.7849
+        },
+        {
+          "year": 2013,
+          "actual": 21.806,
+          "predicted": 16.7849
+        },
+        {
+          "year": 2014,
+          "actual": 18.151,
+          "predicted": 16.7849
+        },
+        {
+          "year": 2015,
+          "actual": 23.444,
+          "predicted": 16.7849
+        },
+        {
+          "year": 2016,
+          "actual": 22.435,
+          "predicted": 16.7849
+        },
+        {
+          "year": 2017,
+          "actual": 21.45,
+          "predicted": 16.7849
+        },
+        {
+          "year": 2018,
+          "actual": 23.67,
+          "predicted": 23.67
+        },
+        {
+          "year": 2019,
+          "actual": 24.887,
+          "predicted": 24.887
+        },
+        {
+          "year": 2020,
+          "actual": 24.561,
+          "predicted": 24.561
+        },
+        {
+          "year": 2021,
+          "actual": 25.064,
+          "predicted": 25.064
+        },
+        {
+          "year": 2022,
+          "actual": 25.141,
+          "predicted": 25.141
+        },
+        {
+          "year": 2023,
+          "actual": 24.428,
+          "predicted": 24.428
+        }
+      ]
+    },
+    "Pulses": {
+      "yield": 0.9454,
+      "rmse": 0.415375,
+      "mae": 0.379506,
+      "r2": 0,
+      "conf": 46.1,
+      "history": [
+        {
+          "year": 2011,
+          "actual": 0.729,
+          "predicted": 0.729
+        },
+        {
+          "year": 2012,
+          "actual": 0.706,
+          "predicted": 0.706
+        },
+        {
+          "year": 2013,
+          "actual": 0.719,
+          "predicted": 0.719
+        },
+        {
+          "year": 2014,
+          "actual": 0.776,
+          "predicted": 0.776
+        },
+        {
+          "year": 2015,
+          "actual": 0.624,
+          "predicted": 0.624
+        },
+        {
+          "year": 2016,
+          "actual": 0.949,
+          "predicted": 0.949
+        },
+        {
+          "year": 2018,
+          "actual": 0.736,
+          "predicted": 0.736
+        },
+        {
+          "year": 2019,
+          "actual": 0.773,
+          "predicted": 0.773
+        },
+        {
+          "year": 2020,
+          "actual": 0.499,
+          "predicted": 0.499
+        },
+        {
+          "year": 2021,
+          "actual": 0.517,
+          "predicted": 0.517
+        },
+        {
+          "year": 2022,
+          "actual": 0.505,
+          "predicted": 0.505
+        },
+        {
+          "year": 2023,
+          "actual": 0.464,
+          "predicted": 0.464
+        }
+      ]
+    },
+    "Rice": {
+      "yield": 3.2456,
+      "rmse": 0.395971,
+      "mae": 0.395899,
+      "r2": 0,
+      "conf": 88.4,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 3.597,
+          "predicted": 3.2456
+        },
+        {
+          "year": 2013,
+          "actual": 3.753,
+          "predicted": 3.2456
+        },
+        {
+          "year": 2014,
+          "actual": 3.634,
+          "predicted": 3.2456
+        },
+        {
+          "year": 2015,
+          "actual": 3.724,
+          "predicted": 3.2456
+        },
+        {
+          "year": 2016,
+          "actual": 3.772,
+          "predicted": 3.2456
+        },
+        {
+          "year": 2017,
+          "actual": 3.853,
+          "predicted": 3.2456
+        },
+        {
+          "year": 2018,
+          "actual": 3.843,
+          "predicted": 3.843
+        },
+        {
+          "year": 2019,
+          "actual": 3.665,
+          "predicted": 3.665
+        },
+        {
+          "year": 2020,
+          "actual": 3.786,
+          "predicted": 3.786
+        },
+        {
+          "year": 2021,
+          "actual": 3.953,
+          "predicted": 3.953
+        },
+        {
+          "year": 2022,
+          "actual": 3.69,
+          "predicted": 3.69
+        },
+        {
+          "year": 2023,
+          "actual": 3.998,
+          "predicted": 3.998
+        }
+      ]
+    },
+    "Sorghum": {
+      "yield": 1.6534,
+      "rmse": 0.822094,
+      "mae": 0.803543,
+      "r2": 0,
+      "conf": 0,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 0.62,
+          "predicted": 0.62
+        },
+        {
+          "year": 2013,
+          "actual": 0.599,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2014,
+          "actual": 0.589,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2015,
+          "actual": 0.587,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2016,
+          "actual": 0.579,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2017,
+          "actual": 0.598,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2018,
+          "actual": 0.616,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2019,
+          "actual": 0.606,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2020,
+          "actual": 0.764,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2021,
+          "actual": 0.831,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2022,
+          "actual": 0.819,
+          "predicted": 1.2582
+        },
+        {
+          "year": 2023,
+          "actual": 0.828,
+          "predicted": 0.828
+        }
+      ]
+    },
+    "Sunflower": {
+      "yield": 1.207,
+      "rmse": 0.031641,
+      "mae": 0.027961,
+      "r2": 0.8253,
+      "conf": 97.8,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 1.199,
+          "predicted": 1.199
+        },
+        {
+          "year": 2013,
+          "actual": 1.241,
+          "predicted": 1.207
+        },
+        {
+          "year": 2014,
+          "actual": 1.265,
+          "predicted": 1.207
+        },
+        {
+          "year": 2015,
+          "actual": 1.194,
+          "predicted": 1.207
+        },
+        {
+          "year": 2016,
+          "actual": 1.041,
+          "predicted": 1.207
+        },
+        {
+          "year": 2017,
+          "actual": 1.218,
+          "predicted": 1.207
+        },
+        {
+          "year": 2018,
+          "actual": 1.406,
+          "predicted": 1.207
+        },
+        {
+          "year": 2019,
+          "actual": 1.281,
+          "predicted": 1.207
+        },
+        {
+          "year": 2020,
+          "actual": 1.457,
+          "predicted": 1.207
+        },
+        {
+          "year": 2021,
+          "actual": 1.484,
+          "predicted": 1.207
+        },
+        {
+          "year": 2022,
+          "actual": 1.566,
+          "predicted": 1.207
+        },
+        {
+          "year": 2023,
+          "actual": 1.657,
+          "predicted": 1.657
+        }
+      ]
+    },
+    "Tomatoes": {
+      "yield": 8.3978,
+      "rmse": 0.992486,
+      "mae": 0.985794,
+      "r2": 0,
+      "conf": 90.2,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 10.099,
+          "predicted": 8.3978
+        },
+        {
+          "year": 2013,
+          "actual": 9.864,
+          "predicted": 8.3978
+        },
+        {
+          "year": 2014,
+          "actual": 9.528,
+          "predicted": 8.3978
+        },
+        {
+          "year": 2015,
+          "actual": 9.33,
+          "predicted": 8.3978
+        },
+        {
+          "year": 2016,
+          "actual": 9.388,
+          "predicted": 8.3978
+        },
+        {
+          "year": 2017,
+          "actual": 9.39,
+          "predicted": 8.3978
+        },
+        {
+          "year": 2018,
+          "actual": 9.441,
+          "predicted": 9.441
+        },
+        {
+          "year": 2019,
+          "actual": 10.158,
+          "predicted": 10.158
+        },
+        {
+          "year": 2020,
+          "actual": 10.274,
+          "predicted": 10.274
+        },
+        {
+          "year": 2021,
+          "actual": 11.77,
+          "predicted": 11.77
+        },
+        {
+          "year": 2022,
+          "actual": 11.838,
+          "predicted": 11.838
+        },
+        {
+          "year": 2023,
+          "actual": 11.076,
+          "predicted": 11.076
+        }
+      ]
+    },
+    "Wheat": {
+      "yield": 2.5599,
+      "rmse": 0.732735,
+      "mae": 0.575483,
+      "r2": 0,
+      "conf": 77.9,
+      "history": [
+        {
+          "year": 2012,
+          "actual": 2.714,
+          "predicted": 2.714
+        },
+        {
+          "year": 2013,
+          "actual": 2.796,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2014,
+          "actual": 2.824,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2015,
+          "actual": 2.726,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2016,
+          "actual": 2.779,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2017,
+          "actual": 2.973,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2018,
+          "actual": 2.85,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2019,
+          "actual": 2.806,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2020,
+          "actual": 2.868,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2021,
+          "actual": 2.996,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2022,
+          "actual": 2.92,
+          "predicted": 2.5599
+        },
+        {
+          "year": 2023,
+          "actual": 3.042,
+          "predicted": 3.042
+        }
+      ]
+    }
+  }
+}

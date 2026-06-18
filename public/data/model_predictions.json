@@ -1,0 +1,179 @@
+{
+  "predictions": [
+    {
+      "crop_encoded": 3,
+      "crop": "Pulses",
+      "year_norm": 0.41666666666666663,
+      "actual": 0.6176,
+      "predicted": 0.9684
+    },
+    {
+      "crop_encoded": 0,
+      "crop": "Cotton",
+      "year_norm": 0.33333333333333326,
+      "actual": 2.0462,
+      "predicted": 2.4215
+    },
+    {
+      "crop_encoded": 4,
+      "crop": "Rice",
+      "year_norm": 0.08333333333333331,
+      "actual": 3.1742,
+      "predicted": 2.7707
+    },
+    {
+      "crop_encoded": 3,
+      "crop": "Pulses",
+      "year_norm": 0.25,
+      "actual": 0.739,
+      "predicted": 1.3381
+    },
+    {
+      "crop_encoded": 0,
+      "crop": "Cotton",
+      "year_norm": 0.8333333333333331,
+      "actual": 2.3021,
+      "predicted": 2.2428
+    },
+    {
+      "crop_encoded": 6,
+      "crop": "Sunflower",
+      "year_norm": 0.5833333333333334,
+      "actual": 1.3452,
+      "predicted": 1.3024
+    },
+    {
+      "crop_encoded": 5,
+      "crop": "Sorghum",
+      "year_norm": 0.5833333333333334,
+      "actual": 0.6417,
+      "predicted": 1.3317
+    },
+    {
+      "crop_encoded": 7,
+      "crop": "Tomatoes",
+      "year_norm": 0.25,
+      "actual": 10.6764,
+      "predicted": 11.6551
+    },
+    {
+      "crop_encoded": 2,
+      "crop": "Potatoes",
+      "year_norm": 0.8333333333333331,
+      "actual": 18.1506,
+      "predicted": 16.7849
+    },
+    {
+      "crop_encoded": 0,
+      "crop": "Cotton",
+      "year_norm": 0.9166666666666666,
+      "actual": 1.6788,
+      "predicted": 2.8037
+    },
+    {
+      "crop_encoded": 3,
+      "crop": "Pulses",
+      "year_norm": 0.08333333333333331,
+      "actual": 0.7569,
+      "predicted": 0.9454
+    },
+    {
+      "crop_encoded": 2,
+      "crop": "Potatoes",
+      "year_norm": 0,
+      "actual": 17.6673,
+      "predicted": 14.0509
+    },
+    {
+      "crop_encoded": 7,
+      "crop": "Tomatoes",
+      "year_norm": 0.33333333333333326,
+      "actual": 10.0887,
+      "predicted": 10.9372
+    },
+    {
+      "crop_encoded": 8,
+      "crop": "Wheat",
+      "year_norm": 0,
+      "actual": 2.3733,
+      "predicted": 1.1656
+    },
+    {
+      "crop_encoded": 1,
+      "crop": "Maize",
+      "year_norm": 0.41666666666666663,
+      "actual": 3.4879,
+      "predicted": 3.2002
+    },
+    {
+      "crop_encoded": 0,
+      "crop": "Cotton",
+      "year_norm": 0,
+      "actual": 2.2801,
+      "predicted": 1.1988
+    },
+    {
+      "crop_encoded": 4,
+      "crop": "Rice",
+      "year_norm": 0.8333333333333331,
+      "actual": 3.6339,
+      "predicted": 3.2456
+    },
+    {
+      "crop_encoded": 8,
+      "crop": "Wheat",
+      "year_norm": 0.6666666666666666,
+      "actual": 2.7138,
+      "predicted": 2.3607
+    },
+    {
+      "crop_encoded": 5,
+      "crop": "Sorghum",
+      "year_norm": 0.9166666666666666,
+      "actual": 0.5865,
+      "predicted": 1.2582
+    },
+    {
+      "crop_encoded": 7,
+      "crop": "Tomatoes",
+      "year_norm": 0.8333333333333331,
+      "actual": 9.5279,
+      "predicted": 8.3978
+    },
+    {
+      "crop_encoded": 5,
+      "crop": "Sorghum",
+      "year_norm": 0.25,
+      "actual": 0.6045,
+      "predicted": 1.6534
+    },
+    {
+      "crop_encoded": 6,
+      "crop": "Sunflower",
+      "year_norm": 0.9166666666666666,
+      "actual": 1.1938,
+      "predicted": 1.207
+    },
+    {
+      "crop_encoded": 8,
+      "crop": "Wheat",
+      "year_norm": 0.9166666666666666,
+      "actual": 2.7256,
+      "predicted": 2.5599
+    },
+    {
+      "crop_encoded": 0,
+      "crop": "Cotton",
+      "year_norm": 0.9999999999999999,
+      "actual": 2.1042,
+      "predicted": 2.7809
+    }
+  ],
+  "metrics": {
+    "rmse": 1.030562,
+    "mae": 0.736162,
+    "r2": 0.9579,
+    "mape": 37.05,
+    "accuracy": 82.5
+  }
+}
